@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+- Fixed an error when checking content tables for a Super Table field that’s missing from project config.
+
 ## 2.7.5.1 - 2023-03-28
 
 ### Fixed
